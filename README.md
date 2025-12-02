@@ -35,8 +35,7 @@ includes/config.php
 Pakai built-in PHP:
 php -S localhost:8000 -t public
 ### **4. Akses aplikasi**
-Buka browser:
-http://localhost:8000/index.php
+Buka browser
 ## 🎯 Fitur Aplikasi
 - Tambah produk
 - Melihat daftar produk
